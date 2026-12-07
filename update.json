@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "force": true,
+  "apkUrl": "https://github.com/Semelion-debug/jjalarm/releases/download/v1.1/JSchedule.apk",
+  "notes": "Forced update test. This version removes SIM tracking and opens the learning sites in your browser."
+}
